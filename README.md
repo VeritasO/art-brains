@@ -6,6 +6,7 @@
 
 - **monalisa** — `monalisa-brain.html` · `monalisa.art.brain`
 - **starry-night** — `starry-night-brain.html` · `starry-night.art.brain`
+- **great-wave** — `great-wave-brain.html` · `great-wave.art.brain`
 
 ## 👪 The family
 
