@@ -8,6 +8,7 @@
 - **starry-night** — `starry-night-brain.html` · `starry-night.art.brain`
 - **great-wave** — `great-wave-brain.html` · `great-wave.art.brain`
 - **ghent-altarpiece** — `ghent-altarpiece-brain.html` · `ghent-altarpiece.art.brain`
+- **the-scream** — `the-scream-brain.html` · `the-scream.art.brain`
 
 ## 👪 The family
 
